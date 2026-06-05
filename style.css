@@ -301,4 +301,46 @@ footer{
     margin-top: 8px;
 }
 
-  
+  /* Responsive */
+@media screen and (max-width: 768px){
+
+    .cards{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .famous-cards{
+        width:100%;
+        justify-content:center;
+    }
+
+    .card{
+        width:90%;    
+    }
+
+    .famous-card{
+       width: 90%;
+    }
+    .famous-card img{
+        height: 560px;
+    }
+
+    .contact-box{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-box form,
+    .contact-info{
+        width:90%;
+    }
+
+    .about-main{
+        padding:20px;
+    }
+
+    nav ul li{
+        display:block;
+        margin:10px 0;
+    }
+}
